@@ -11,7 +11,7 @@ Settings is accessible from the gear icon at the bottom of the left navigation b
 
 ## Resources
 
-The Resources page lists every AI provider extension that is installed. Each provider appears as a card. The right column of each card shows the named connections that have already been configured for that provider, or a **Create new …** button to configure it for the first time.
+The Resources page lists every AI provider extension that is installed. Each provider appears as a card. The right column of each card shows the named connections that have already been configured for that provider, or a **Create new ...** button to configure it for the first time.
 
 Provider extensions available:
 
@@ -24,7 +24,9 @@ Provider extensions available:
 | **Ollama** | Local Ollama inference server |
 | **Mistral** | Mistral AI API |
 | **Milvus** | Milvus / Zilliz vector database (used by Knowledges) |
+| **Gemini** | Google Gemini API |
 | **Docling** | Docling document parser (used by Knowledges) |
+| **Cursor** | Cursor API |
 | **Container** | Container registry for sandbox images |
 | **Claude** | Anthropic Claude API |
 
@@ -79,6 +81,10 @@ Preferences has a search field and a set of sub-sections accessible from the lef
 - **Show Chat Window** — show or hide the chat panel.
 - **Max Attachment File Size** — maximum size in MB for file attachments in chat.
 
+### Docker Compatibility
+
+Controls Docker compatibility settings for container operations.
+
 ### Editor
 
 Settings for the built-in code editor.
@@ -108,6 +114,10 @@ Settings that apply across all installed extensions.
 
 Kubernetes cluster connection settings.
 
+### MCP
+
+Settings for Model Context Protocol server management.
+
 ### Minimize on login / Start on login
 
 Controls whether Kaiden launches at login and whether it starts minimised.
@@ -116,6 +126,30 @@ Controls whether Kaiden launches at login and whether it starts minimised.
 
 Re-run or reset the onboarding flow.
 
+### Registries
+
+Container image registry configuration.
+
+### Skills
+
+Settings for managing agent skills.
+
 ### Tasks
 
 Background task settings.
+
+### Telemetry
+
+Controls whether anonymous usage data is collected.
+
+### Terminal
+
+Settings for the built-in terminal emulator.
+
+### Tray Icon Color
+
+Choose the system tray icon color.
+
+### Window
+
+Controls whether Kaiden remembers window position and size between sessions.

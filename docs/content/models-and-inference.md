@@ -29,6 +29,7 @@ Kaiden ships with extensions for the following cloud providers:
 | Provider | Type | Notes |
 |---|---|---|
 | **Claude** | Cloud | Anthropic API. Supports custom base URLs. |
+| **Cursor** | Cloud | Cursor API. Provides access to models through your Cursor account. |
 | **Mistral** | Cloud | Mistral API. |
 | **Gemini** | Cloud | Google Gemini API. |
 | **Vertex AI** | Cloud | Google Cloud — runs Anthropic Claude models (claude-opus-4, claude-sonnet-4, claude-haiku-4) on your GCP project. Authenticates via Application Default Credentials. |
