@@ -11,22 +11,24 @@ Settings is accessible from the gear icon at the bottom of the left navigation b
 
 ## Resources
 
-The Resources page lists every AI provider extension that is installed. Each provider appears as a card. The right column of each card shows the named connections that have already been configured for that provider, or a **Create new …** button to configure it for the first time.
+The Resources page lists every AI provider extension that is installed. Each provider appears as a card. The right column of each card shows the named connections that have already been configured for that provider, or a **Create new ...** button to configure it for the first time.
 
 Provider extensions available:
 
 | Provider | What it connects to |
 |---|---|
-| **Vertex AI** | Google Cloud Vertex AI |
-| **RamaLama** | Local RamaLama inference server |
-| **OpenShift AI** | Red Hat OpenShift AI cluster |
-| **OpenAI** | OpenAI API (or any OpenAI-compatible endpoint) |
-| **Ollama** | Local Ollama inference server |
-| **Mistral** | Mistral AI API |
-| **Milvus** | Milvus / Zilliz vector database (used by Knowledges) |
-| **Docling** | Docling document parser (used by Knowledges) |
-| **Container** | Container registry for sandbox images |
 | **Claude** | Anthropic Claude API |
+| **Cursor** | Cursor API |
+| **Docling** | Docling document parser (used by Knowledges) |
+| **Gemini** | Google Gemini API |
+| **Milvus** | Milvus / Zilliz vector database (used by Knowledges) |
+| **Mistral** | Mistral AI API |
+| **Ollama** | Local Ollama inference server |
+| **OpenAI** | OpenAI API (or any OpenAI-compatible endpoint) |
+| **OpenShift AI** | Red Hat OpenShift AI cluster |
+| **RamaLama** | Local RamaLama inference server |
+| **Vertex AI** | Google Cloud Vertex AI |
+| **Container** | Container registry for sandbox images |
 
 Configured connections appear alongside the provider card with a delete icon. To manage the full detail of an extension — including API keys, base URLs, and model selection — click through to **Extensions** in the main navigation.
 
@@ -79,6 +81,10 @@ Preferences has a search field and a set of sub-sections accessible from the lef
 - **Show Chat Window** — show or hide the chat panel.
 - **Max Attachment File Size** — maximum size in MB for file attachments in chat.
 
+### Docker Compatibility
+
+Configure Docker compatibility mode for environments where Docker is the container runtime instead of Podman.
+
 ### Editor
 
 Settings for the built-in code editor.
@@ -112,10 +118,42 @@ Kubernetes cluster connection settings.
 
 Controls whether Kaiden launches at login and whether it starts minimised.
 
+### MCP
+
+Settings for MCP (Model Context Protocol) server management and configuration.
+
 ### Onboarding
 
 Re-run or reset the onboarding flow.
 
+### Registries
+
+Container registry configuration for pulling sandbox images and extensions.
+
+### Skills
+
+Settings for managing and discovering agent skills.
+
 ### Tasks
 
 Background task settings.
+
+### Telemetry
+
+Controls whether anonymous usage data is collected to help improve Kaiden.
+
+### Terminal
+
+Settings for the built-in terminal emulator, including font size and shell configuration.
+
+### Tray Icon Color
+
+Customize the system tray icon color to match your desktop theme.
+
+### User Confirmation
+
+Controls whether confirmation dialogs are shown for potentially destructive actions.
+
+### Window
+
+Settings for remembering window size and position between sessions.
